@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768957645581,
+      "tag": "0000_cheerful_prowler",
+      "breakpoints": true
+    }
+  ]
+}
